@@ -1,0 +1,18 @@
+# Install GPU PyTorch FIRST, then this file:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+torch
+torchvision
+scikit-learn
+pandas
+matplotlib
+seaborn
+pillow
+tqdm
+kagglehub
+onnx
+onnxruntime
+opencv-python
+ipykernel
+nbclient
+nbformat
+numpy
